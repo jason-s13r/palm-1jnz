@@ -411,8 +411,8 @@ packages:
     os: [win32]
 
   '@jason-s13r/palm-worker@file:vendor/palm-worker.tgz':
-    resolution: {integrity: sha512-//WYHmxJkQVN5+DiPXFkbhYn9ljRbP3w7BoppV1Va8Kw/CfVn1PpXulTc4bTxNPQHAq6N3Hyj0RmqrjO8Tj7UQ==, tarball: file:vendor/palm-worker.tgz}
-    version: 0.19.0
+    resolution: {integrity: sha512-yMwiKD7ccXRVBiFJl6tC5seYABTqDKCAj8ROKWnl65BeHmNgMJh/rlERMMfkr9CdvOw9P4aV6qFELDyFlNTJmw==, tarball: file:vendor/palm-worker.tgz}
+    version: 0.20.0
     hasBin: true
 
   '@jridgewell/resolve-uri@3.1.3':
