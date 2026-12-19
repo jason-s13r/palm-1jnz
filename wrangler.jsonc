@@ -46,6 +46,7 @@
   // and the browser redirect to jason.schwarzenberger.co.nz (browserRedirect
   // in palm.config.ts), which replaces the zone's old Redirect Rule.
   "workers_dev": false,
+  "placement": { "mode": "smart" },
   "routes": [{ "pattern": "1j.nz/*", "zone_name": "1j.nz" }],
   "vars": {
     "PALM_VIDEO_QUOTA_MB": "512"
